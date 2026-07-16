@@ -1,0 +1,16 @@
+fastapi==0.109.2
+uvicorn==0.27.1
+python-dateutil
+
+google-generativeai>=0.7.0
+python-dotenv
+requests
+httpx
+pdfplumber
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==4.0.1
+cryptography
+sqlalchemy
+python-multipart
+pandas==2.1.4

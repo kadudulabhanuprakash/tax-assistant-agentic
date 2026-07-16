@@ -1,0 +1,91 @@
+# ============================================================
+# Python / Backend
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Environment & Secrets
+.env
+*.env
+secret.key
+encryption.key
+*.key
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploads / generated files
+software/backend/uploads/
+software/backend/cache/
+software/backend/data/
+software/backend/sample_files/
+
+# Poppler binaries (large OS-specific binaries - install separately)
+software/backend/utils/poppler/
+
+# SQLite database (runtime data)
+users.db
+software/backend/users.db
+
+# Misc auto-generated files
+software/backend/0.7.0
+
+# Log files
+*.log
+
+# ============================================================
+# Node / Frontend
+# ============================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Next.js build output
+.next/
+out/
+build/
+
+# ============================================================
+# PDFs / Sample files (large binary files)
+# ============================================================
+*.pdf
+
+# ============================================================
+# OS generated
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# IDE / Editor
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ============================================================
+# Misc
+# ============================================================
+*.bak
+*.tmp

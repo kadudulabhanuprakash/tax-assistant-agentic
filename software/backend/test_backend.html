@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Backend Test</title>
+</head>
+<body>
+    <h1>Testing Backend Connection</h1>
+    <button onclick="testRegister()">Test Register</button>
+    <button onclick="testLogin()">Test Login</button>
+    <div id="result"></div>
+
+    <script>
+        async function testRegister() {
+            const formData = new URLSearchParams();
+            formData.append('username', 'testuser');
+            formData.append('password', 'testpass123');
+
+            try {
+                const res = await fetch('http://localhost:8000/register', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: formData
+                });
+                const data = await res.json();
+                document.getElementById('result').innerHTML = `<pre>${JSON.stringify(data, null, 2)}</pre>`;
+            } catch (err) {
+                document.getElementById('result').innerHTML = `<pre style="color:red">Error: ${err.message}</pre>`;
+            }
+        }
+
+        async function testLogin() {
+            const formData = new URLSearchParams();
+            formData.append('username', 'testuser');
+            formData.append('password', 'testpass123');
+
+            try {
+                const res = await fetch('http://localhost:8000/token', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: formData
+                });
+                const data = await res.json();
+                document.getElementById('result').innerHTML = `<pre>${JSON.stringify(data, null, 2)}</pre>`;
+            } catch (err) {
+                document.getElementById('result').innerHTML = `<pre style="color:red">Error: ${err.message}</pre>`;
+            }
+        }
+    </script>
+</body>
+</html>
